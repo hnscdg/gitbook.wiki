@@ -7,6 +7,7 @@ http报文有请求报文和响应报文两种。这两种报文都有四部分�
 ### 请求报文的请求首行
 
 请求报文的请求首行也叫请求行，由 ***请求方法、[空格]、URL、[空格]、HTTP版本*** 组成。如下图所示：
+
 ![请求报文](https://github.com/hnscdg/gitbook/blob/master/assets/http/%E8%AF%B7%E6%B1%82%E6%8A%A5%E6%96%87.png)
 
 ``` http
@@ -18,6 +19,7 @@ HTTP版本：目前有 HTTP/1.0、HTTP/1.1、HTTP/2.0 版本，其中 HTTP1.0 �
 ### 响应报文的请求首行
 
 响应报文的请求首行也叫响应行，由 ***HTTP版本、[空格]、状态码*** 组成。如下图所示：
+
 ![响应报文](https://github.com/hnscdg/gitbook/blob/master/assets/http/%E5%93%8D%E5%BA%94%E6%8A%A5%E6%96%87.png)
 
 ## 请求头
