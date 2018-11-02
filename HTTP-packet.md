@@ -7,7 +7,7 @@ http报文有请求报文和响应报文两种。这两种报文都有四部分�
 ### 请求报文的请求首行
 
 请求报文的请求首行也叫请求行，由 ***请求方法、[空格]、URL、[空格]、HTTP版本*** 组成。如下图所示：
-![请求报文](../assets/http/请求报文.png)
+![请求报文](https://github.com/hnscdg/gitbook/blob/master/assets/http/%E8%AF%B7%E6%B1%82%E6%8A%A5%E6%96%87.png)
 
 ``` http
 请求方法：向请求资源指定的资源发送请求报文的方法，其作用是可以指定请求的资源按期望产生某种行为。
@@ -18,7 +18,7 @@ HTTP版本：目前有 HTTP/1.0、HTTP/1.1、HTTP/2.0 版本，其中 HTTP1.0 �
 ### 响应报文的请求首行
 
 响应报文的请求首行也叫响应行，由 ***HTTP版本、[空格]、状态码*** 组成。如下图所示：
-![响应报文](../assets/http/响应报文.png)
+![响应报文](https://github.com/hnscdg/gitbook/blob/master/assets/http/%E5%93%8D%E5%BA%94%E6%8A%A5%E6%96%87.png)
 
 ## 请求头
 
@@ -26,13 +26,13 @@ HTTP版本：目前有 HTTP/1.0、HTTP/1.1、HTTP/2.0 版本，其中 HTTP1.0 �
 
 HTTP首部字段分为4中：***通用首部字段，请求首部字段，响应首部字段，实体首部字段。***
 
-![http 报文](../assets/http/http报文.png)
+![http 报文](https://github.com/hnscdg/gitbook/blob/master/assets/http/http%E6%8A%A5%E6%96%87.png)
 
 ## 请求正文
 
 在请求报文中，一般是 post/put 提交的表单信息。与请求头之间有 CRLF 即空行。
 
-![GET请求报文](../assets/http/httpGet.png)
-![POST请求报文](../assets/http/httpPost.png)
-![200响应报文](../assets/http/http200.png)
-![404响应报文](../assets/http/http404.png)
+![GET请求报文](https://github.com/hnscdg/gitbook/blob/master/assets/http/httpGet.png)
+![POST请求报文](https://github.com/hnscdg/gitbook/blob/master/assets/http/httpPost.png)
+![200响应报文](https://github.com/hnscdg/gitbook/blob/master/assets/http/http200.png)
+![404响应报文](https://github.com/hnscdg/gitbook/blob/master/assets/http/http404.png)
