@@ -1,4 +1,3 @@
-# HTTP
 ## HTTP状态码
 
 ``` http
