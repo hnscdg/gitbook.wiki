@@ -9,7 +9,7 @@
 | Accept-Encoding | 指定浏览器可以支持的web服务器返回内容压缩编码类型。| Accept-Encoding: compress, gzip|
 | Accept-Language | 浏览器可接受的语言 | Accept-Language: en,zh|
 | Accept-Ranges | 可以请求网页实体的一个或者多个子范围字段 | Accept-Ranges: bytes|
-| Authorization | HTTP授权的授权证书 | Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
+| Authorization | HTTP授权的授权证书 | Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ== |
 | Cache-Control | 指定请求和响应遵循的缓存机制 | Cache-Control: no-cache|
 | Connection | 表示是否需要持久连接。（HTTP 1.1默认进行持久连接）| Connection: close|
 | Cookie | HTTP请求发送时，会把保存在该请求域名下的所有cookie值一起发送给web服务器。| Cookie: $Version=1; Skin=new;|
@@ -57,8 +57,7 @@
 | Location | 用来重定向接收方到非请求URL的位置来完成请求或标识新的资源 | Location: http://www.zcmhi.com/archives/94.html|
 | Pragma | 包括实现特定的指令，它可应用到响应链上的任何接收方 | Pragma: no-cache|
 | Proxy-Authenticate | 它指出认证方案和可应用到代理的该URL上的参数 | Proxy-Authenticate: Basic|
-| refresh | 应用于重定向或一个新的资源被创造，在5秒之后重定向（由网景提出，被大部分浏览器支持）| Refresh: 5; url=
-http://www.zcmhi.com/archives/94.html|
+| refresh | 应用于重定向或一个新的资源被创造，在5秒之后重定向（由网景提出，被大部分浏览器支持）| Refresh: 5; url=http://www.zcmhi.com/archives/94.html|
 | Retry-After | 如果实体暂时不可取，通知客户端在指定时间之后再次尝试 | Retry-After: 120|
 | Server | web服务器软件名称 | Server: Apache/1.3.27 (Unix) (Red-Hat/Linux)|
 | Set-Cookie | 设置Http Cookie | Set-Cookie: UserID=JohnDoe; Max-Age=3600; Version=1|
