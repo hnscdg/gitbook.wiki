@@ -212,6 +212,8 @@
 
 - [How To Optimize Your Site With HTTP Caching](https://betterexplained.com/articles/how-to-optimize-your-site-with-http-caching/)
 
+- [99%的人都理解错了HTTP中GET与POST的区别](https://zhuanlan.zhihu.com/p/22536382)
+
 ### 前端性能优化
 
 - [常见的前端性能优化手段都有哪些](https://www.zhihu.com/question/40505685)
