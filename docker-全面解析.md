@@ -320,7 +320,7 @@ RUN apt-get update && apt-get install -y \
 17. Dockerfile command summary
 
 * FROM: 只要可能就使用官方镜像库作为基础镜像
-* 
+
 * RUN: 为保持可读性、方便理解、可维护性，把长或者复杂的RUN语句使用\分隔符分成多行
     - 不建议RUN apt-get update独立成行，否则如果后续包有更新，那么也不会再执行更新
 
