@@ -226,10 +226,6 @@
 
 - [37 Essential JavaScript Interview Questions](https://www.toptal.com/javascript/interview-questions)
 
-## 知识体系汇总
-
-- [github上最全的资源教程-前端涉及的所有知识体系](https://www.cnblogs.com/bymax/p/5878113.html)
-
 ## 快捷键汇总
 
 - [Visaul Studio Code常用的快捷键](https://lzw.me/a/vscode-visual-studio-code-shortcut.html)
