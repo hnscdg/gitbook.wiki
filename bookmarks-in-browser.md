@@ -14,6 +14,8 @@
 
 - [Typescript](https://www.typescriptlang.org/docs/home.html)
 
+- [Open-Open](http://www.open-open.com/)
+
 ## 官方手册
 
 - [npm package.json配置](https://docs.npmjs.com/files/package.json)
