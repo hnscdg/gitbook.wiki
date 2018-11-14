@@ -134,6 +134,7 @@ COPY复制新文件或者目录并且添加到容器指定路径中 。用法同
 每个 Dockerfile 中只能有一个ENTRYPOINT，当指定多个时，只有最后一个生效。
 
 **Exec form ENTRYPOINT 例子**
+
 通过ENTRYPOINT使用 exec form 方式设置稳定的默认命令和选项，而使用CMD添加默认之外经常被改动的选项。
 
 ```dockerfile
@@ -151,6 +152,7 @@ VOLUME ["/var/www", "/var/log/apache2", "/etc/apache2"]
 ENTRYPOINT ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]
 ```
 **Shell form ENTRYPOINT 例子**
+
 这种方式会在/bin/sh -c中执行，会忽略任何CMD或者docker run命令行选项，为了确保docker stop能够停止长时间运行ENTRYPOINT的容器，确保执行的时候使用exec选项。
 
 ```dockerfile
