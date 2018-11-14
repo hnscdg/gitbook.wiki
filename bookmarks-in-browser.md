@@ -1,5 +1,45 @@
 # 网址汇总
 
+## 整理书签汇总
+
+### HTTP
+
+- [HTTP缓存机制及原理](https://www.cnblogs.com/chenqf/p/6386163.html)
+
+- [彻底理解浏览器缓存机制](https://www.cnblogs.com/shixiaomiao1122/p/7591556.html)
+
+- [How To Optimize Your Site With HTTP Caching](https://betterexplained.com/articles/how-to-optimize-your-site-with-http-caching/)
+
+- [99%的人都理解错了HTTP中GET与POST的区别](https://zhuanlan.zhihu.com/p/22536382)
+
+### 前端性能优化
+
+- [常见的前端性能优化手段都有哪些](https://www.zhihu.com/question/40505685)
+
+- [2018 前端性能优化清单](https://juejin.im/post/5a966bd16fb9a0635172a50a)
+
+- [网站性能优化实战——从12.67s到1.06s的故事](https://zhuanlan.zhihu.com/p/35224473)
+
+### 互联网协议
+
+- [TCP协议简介](http://www.ruanyifeng.com/blog/2017/06/tcp-protocol.html)
+
+- [互联网协议入门一](http://www.ruanyifeng.com/blog/2012/05/internet_protocol_suite_part_i.html)
+
+- [互联网协议入门二](http://www.ruanyifeng.com/blog/2012/06/internet_protocol_suite_part_ii.html)
+
+## git
+
+- [Git checkout command](http://www.cnblogs.com/hutaoer/archive/2013/05/07/git_checkout.html)
+
+- [Git基本命令和GitFlow工作流](https://www.cnblogs.com/myqianlan/p/4195994.html)
+
+## docker
+
+- [Docker — 从入门到实践](https://yeasy.gitbooks.io/docker_practice/content/)
+
+- [非常详细的Docker入门](http://www.open-open.com/lib/view/open1423703640748.html)
+
 ## 学习网址汇总
 
 - [伯乐在线](http://blog.jobbole.com/)
@@ -193,43 +233,3 @@
 ## 快捷键汇总
 
 - [Visaul Studio Code常用的快捷键](https://lzw.me/a/vscode-visual-studio-code-shortcut.html)
-
-## git
-
-- [Git checkout command](http://www.cnblogs.com/hutaoer/archive/2013/05/07/git_checkout.html)
-
-- [Git基本命令和GitFlow工作流](https://www.cnblogs.com/myqianlan/p/4195994.html)
-
-## docker
-
-- [Docker — 从入门到实践](https://yeasy.gitbooks.io/docker_practice/content/)
-
-- [非常详细的Docker入门](http://www.open-open.com/lib/view/open1423703640748.html)
-
-## 整理书签汇总
-
-### HTTP
-
-- [HTTP缓存机制及原理](https://www.cnblogs.com/chenqf/p/6386163.html)
-
-- [彻底理解浏览器缓存机制](https://www.cnblogs.com/shixiaomiao1122/p/7591556.html)
-
-- [How To Optimize Your Site With HTTP Caching](https://betterexplained.com/articles/how-to-optimize-your-site-with-http-caching/)
-
-- [99%的人都理解错了HTTP中GET与POST的区别](https://zhuanlan.zhihu.com/p/22536382)
-
-### 前端性能优化
-
-- [常见的前端性能优化手段都有哪些](https://www.zhihu.com/question/40505685)
-
-- [2018 前端性能优化清单](https://juejin.im/post/5a966bd16fb9a0635172a50a)
-
-- [网站性能优化实战——从12.67s到1.06s的故事](https://zhuanlan.zhihu.com/p/35224473)
-
-### 互联网协议
-
-- [TCP协议简介](http://www.ruanyifeng.com/blog/2017/06/tcp-protocol.html)
-
-- [互联网协议入门一](http://www.ruanyifeng.com/blog/2012/05/internet_protocol_suite_part_i.html)
-
-- [互联网协议入门二](http://www.ruanyifeng.com/blog/2012/06/internet_protocol_suite_part_ii.html)
