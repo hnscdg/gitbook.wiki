@@ -1,4 +1,4 @@
-
+[非常详细的Docker学习笔记](http://www.open-open.com/lib/view/open1423703640748.html)
 
 # Dockerfile
 Docker 可以通过 Dockerfile 的内容来自动构建镜像。Dockerfile 是一个包含创建镜像所有命令的文本文件，通过docker build命令可以根据 Dockerfile 的内容构建镜像，在介绍如何构建之前先介绍下 Dockerfile 的基本语法结构。
@@ -18,6 +18,7 @@ Dockerfile 有以下指令选项:
 * ONBUILD
 
 1. FROM
+
 用法:
 
 > `FROM <image>`
@@ -34,6 +35,7 @@ Dockerfile 有以下指令选项:
 * 如果FROM语句没有指定镜像标签，则默认使用latest标签
 
 2. MAINTAINER
+
 用法:
 
 > `MAINTAINER <name>`
@@ -41,9 +43,10 @@ Dockerfile 有以下指令选项:
 指定创建镜像的用户
 
 3. RUN
+
 RUN 有两种使用方式
 
-* RUN
+* RUN ["executable", "param1", "param2"]
 
 * RUN "executable", "param1", "param2"
   
@@ -60,6 +63,7 @@ exec 方式会被解析为一个 JSON 数组，所以必须使用双引号而不
 RUN产生的缓存在下一次构建的时候是不会失效的，会被重用，可以使用--no-cache选项，即docker build --no-cache，如此便不会缓存。
 
 4. CMD
+
 CMD有三种使用方式:
 
 * CMD "executable","param1","param2"
@@ -128,6 +132,7 @@ COPY复制新文件或者目录并且添加到容器指定路径中 。用法同
 配置容器启动后执行的命令，并且不可被 docker run 提供的参数覆盖，而CMD是可以被覆盖的。如果需要覆盖，则可以使用docker run --entrypoint选项。
 
 每个 Dockerfile 中只能有一个ENTRYPOINT，当指定多个时，只有最后一个生效。
+
 **Exec form ENTRYPOINT 例子**
 通过ENTRYPOINT使用 exec form 方式设置稳定的默认命令和选项，而使用CMD添加默认之外经常被改动的选项。
 
