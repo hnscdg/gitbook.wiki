@@ -43,4 +43,6 @@
 
 - [MuYunyun blog](https://github.com/MuYunyun/blog)
 
+- [nicejade blog](https://github.com/nicejade/Front-end-tutorial)
+
 - [jawil blog](https://github.com/jawil/blog)<sup>reading</sup>
