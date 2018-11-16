@@ -30,6 +30,11 @@
 
 - [corefx](https://github.com/dotnet/corefx)
 
+## SQL sample
+
+- [northwind sample](https://github.com/cjlee/northwind)
+
+- [sql-server-samples](https://github.com/Microsoft/sql-server-samples)
 
 ## 笔记整理
 
