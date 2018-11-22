@@ -20,6 +20,8 @@
 
 - [网站性能优化实战——从12.67s到1.06s的故事](https://zhuanlan.zhihu.com/p/35224473)
 
+- [关于请求被挂起页面加载缓慢问题的追查](http://fex.baidu.com/blog/2015/01/chrome-stalled-problem-resolving-process)
+
 ### 互联网协议
 
 - [TCP协议简介](http://www.ruanyifeng.com/blog/2017/06/tcp-protocol.html)
