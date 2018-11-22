@@ -206,6 +206,8 @@
 
 - [前端进阶-升级你的网络](https://segmentfault.com/a/1190000004569460#articleHeader0)
 
+- [测试帐号](https://c.hidexx.com/tutorial/trial_port?from=doub.io)
+
 ## 架构和设计模式
 
 - [架构设计](http://www.aizhengli.com/architecture-design)
