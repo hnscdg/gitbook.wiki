@@ -42,6 +42,8 @@
 
 - [非常详细的Docker入门](http://www.open-open.com/lib/view/open1423703640748.html)
 
+- [深入理解Docker(镜像、容器、服务、swarm、stack)](https://blog.csdn.net/oChangWen/article/details/75758211)
+
 ## 学习网址汇总
 
 - [伯乐在线](http://blog.jobbole.com/)
