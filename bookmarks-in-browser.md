@@ -50,6 +50,8 @@
 
 - [十大经典排序算法（动图演示）](https://www.cnblogs.com/onepixel/articles/7674659.html)
 
+- [深入理解 call，apply 和 bind](https://www.cnblogs.com/onepixel/p/5143863.html)
+
 ## git
 
 - [Git checkout command](http://www.cnblogs.com/hutaoer/archive/2013/05/07/git_checkout.html)
