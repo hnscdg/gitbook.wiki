@@ -66,6 +66,26 @@
 
 - [webpack configuration](https://webpack.js.org/configuration/)
 
+## 面试
+
+- [JavaScript 必知的10个面试题](https://funteas.com/topic/5ac7626f7be5304e6850cf92)
+
+- [面试需要知道的8种数据结构](https://www.qdfuns.com/article/40048/01336c1373902a1a28c182f8d74f79ea.html)
+
+- [从输入URL到页面加载的过程解析](https://zhuanlan.zhihu.com/p/34453198?group_id=957277541711540224)
+
+- [浏览器多进程到JS单线程，JS运行机制的讲解](https://segmentfault.com/a/1190000012925872#articleHeader0)
+
+- [C# 面试题](https://www.jobui.com/mianshiti/it/sharp/)
+
+- [40 important HTML 5 Interview questions with answers](https://www.codeproject.com/articles/702051/important-html-interview-questions-with-ansew)
+
+- [37 Essential JavaScript Interview Questions](https://www.toptal.com/javascript/interview-questions)
+
+- [javascript algorithm](https://www.thatjsdude.com/interview/js1.html)
+
+---
+
 ## 前端开发汇总
 
 ### JavaScript
@@ -219,22 +239,6 @@
 - [设计模式-面向对象的设计原则](http://www.cnblogs.com/gpdm/p/5920316.html)
 
 - [里式替换原则](http://www.cnblogs.com/ajunForNet/p/4227921.html)
-
-## 面试
-
-- [JavaScript 必知的10个面试题](https://funteas.com/topic/5ac7626f7be5304e6850cf92)
-
-- [面试需要知道的8种数据结构](https://www.qdfuns.com/article/40048/01336c1373902a1a28c182f8d74f79ea.html)
-
-- [从输入URL到页面加载的过程解析](https://zhuanlan.zhihu.com/p/34453198?group_id=957277541711540224)
-
-- [浏览器多进程到JS单线程，JS运行机制的讲解](https://segmentfault.com/a/1190000012925872#articleHeader0)
-
-- [C# 面试题](https://www.jobui.com/mianshiti/it/sharp/)
-
-- [40 important HTML 5 Interview questions with answers](https://www.codeproject.com/articles/702051/important-html-interview-questions-with-ansew)
-
-- [37 Essential JavaScript Interview Questions](https://www.toptal.com/javascript/interview-questions)
 
 ## 快捷键汇总
 
