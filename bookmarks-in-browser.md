@@ -30,6 +30,26 @@
 
 - [互联网协议入门二](http://www.ruanyifeng.com/blog/2012/06/internet_protocol_suite_part_ii.html)
 
+### JavaScript
+
+- [JavaScript教程-网道](https://wangdoc.com/javascript/index.html)
+
+- [JavaScript设计模式读后感](https://segmentfault.com/a/1190000007899742)
+
+- [JavaScript闭包的底层运作机制](https://funteas.com/topic/5ac85cbf7be5304e6850cfa4)
+
+- [Understanding Super and Extends in JavaScript ES6](https://medium.com/beginners-guide-to-mobile-web-development/super-and-extends-in-javascript-es6-understanding-the-tough-parts-6120372d3420)
+
+- [Learning JavaScript with John Resig](https://johnresig.com/)
+
+- [JavaScript 深入了解对象的属性](https://www.cnblogs.com/polk6/p/4562281.html)
+
+- [JavaScript 彻底理解同步异步和事件循环](https://segmentfault.com/a/1190000004322358)
+
+- [史上最详细的JavaScript事件使用指南](http://www.codeceo.com/article/javascript-event-guide.html)
+
+- [十大经典排序算法（动图演示）](https://www.cnblogs.com/onepixel/articles/7674659.html)
+
 ## git
 
 - [Git checkout command](http://www.cnblogs.com/hutaoer/archive/2013/05/07/git_checkout.html)
@@ -84,29 +104,21 @@
 
 - [javascript algorithm](https://www.thatjsdude.com/interview/js1.html)
 
+## ABP
+
+- [Abp框架学习之MPA实操演练](https://github.com/sheng-jie/LearningMpaAbp)
+
+- [ABP框架中的领域事件](https://www.jb51.net/article/87174.htm)
+
+- [简书-ABP专题](https://www.jianshu.com/c/f95c3c0d2bac)
+
+- [脚本之家-ABP专题](https://www.jb51.net/list/list_34_1.htm)
+
+- [后台工作者HangFire与ABP框架Abp.HangFire及扩展](https://blog.csdn.net/anyusheng/article/details/78672965)
+
 ---
 
 ## 前端开发汇总
-
-### JavaScript
-
-#### ECMASCript(ES)
-
-- [JavaScript教程-网道](https://wangdoc.com/javascript/index.html)
-
-- [JavaScript设计模式读后感](https://segmentfault.com/a/1190000007899742)
-
-- [JavaScript闭包的底层运作机制](https://funteas.com/topic/5ac85cbf7be5304e6850cfa4)
-
-- [Understanding Super and Extends in JavaScript ES6](https://medium.com/beginners-guide-to-mobile-web-development/super-and-extends-in-javascript-es6-understanding-the-tough-parts-6120372d3420)
-
-- [Learning JavaScript with John Resig](https://johnresig.com/)
-
-- [JavaScript 深入了解对象的属性](https://www.cnblogs.com/polk6/p/4562281.html)
-
-- [JavaScript 彻底理解同步异步和事件循环](https://segmentfault.com/a/1190000004322358)
-
-- [史上最详细的JavaScript事件使用指南](http://www.codeceo.com/article/javascript-event-guide.html)
 
 #### Angularjs
 
@@ -193,18 +205,6 @@
 ### SQLServer
 
 - [SQL Server 学习相关资料](https://www.cnblogs.com/xirongliu/archive/2013/05/09/3069276.html)
-
-## ABP
-
-- [Abp框架学习之MPA实操演练](https://github.com/sheng-jie/LearningMpaAbp)
-
-- [ABP框架中的领域事件](https://www.jb51.net/article/87174.htm)
-
-- [简书-ABP专题](https://www.jianshu.com/c/f95c3c0d2bac)
-
-- [脚本之家-ABP专题](https://www.jb51.net/list/list_34_1.htm)
-
-- [后台工作者HangFire与ABP框架Abp.HangFire及扩展](https://blog.csdn.net/anyusheng/article/details/78672965)
 
 ## 其他
 
