@@ -1,16 +1,16 @@
 | Symbol| Name |
 |--|--|
 |~|Tilde /'tɪldə/|
-|&|Ampersand, epershand, symbol|
-|#	|Octothorpe, number, pound, sharp, hash|
+|&|Ampersand, /'æmpəsænd/ epershand, symbol|
+|#	|Octothorpe, number, pound  /paʊnd/, sharp, hash|
 |!	|Exclamation mark, exclamation point|
 |@	|Ampersat,arobase,asperand, at|
 |§	|Micro, section|
-|^	|Caret, circumflex|
-|*	|Asterisk|
-|()	|Parenthesis|
-|{}	|Brace, Curly Brackets|
-|[]	|Brackets|
+|^	|Caret /'kærət/|
+|*	|Asterisk /'æstərɪsk/ |
+|()	|Parenthesis /pə'rɛnθəsɪs/ |
+|{}	|Brace,  /breɪs/  Curly Brackets|
+|[]	|Brackets /'brækɪt/ |
 |:	|Colon  /'kolən/ |
 |-	|Hyphen, minus, dash|
 |_	|Underscore|
@@ -20,7 +20,7 @@
 |+	|plus|
 |=	|Equal|
 |`	|Acute, back quote|
-|;	|Semicolon  /'sɛmɪkolən/ |
+|;	|Semicolon  /,semɪ'kəʊlən/ |
 |""	|Quote  /kwəʊt/ |
 |''	|Apostrophe, single quote|
 |,	|Comma|
